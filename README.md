@@ -6,7 +6,7 @@
 
 **Browse the last 24 hours of news ranked by relevance to the UPSC and state PSC syllabi.**
 
-[Run locally](#quick-start) · [News ingestion](lib/ingest.ts) · [Ranking rules](lib/rank.ts)
+[**Interactive walkthrough**](https://mudityaraghav.vercel.app/lab/index.html?project=news) · [Run locally](#quick-start) · [News ingestion](lib/ingest.ts) · [Ranking rules](lib/rank.ts)
 
 <p align="center">
   <a href="docs/">Documentation</a> ·
