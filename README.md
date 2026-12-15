@@ -2,13 +2,13 @@
   <img src="public/brand/logo.jpg" alt="The Bureaucracy masthead portrait" width="96" style="border-radius:50%" />
 </p>
 
-<h1 align="center">The Bureaucracy</h1>
+<h1 align="center">The Bureaucracy · Civil services news</h1>
 
-<p align="center"><strong>Civil-services intelligence, ranked.</strong><br/>
-A Hacker News-style 24-hour radar for UPSC and state PSC aspirants.</p>
+**Browse the last 24 hours of news ranked by relevance to the UPSC and state PSC syllabi.**
+
+[Run locally](#quick-start) · [News ingestion](lib/ingest.ts) · [Ranking rules](lib/rank.ts)
 
 <p align="center">
-  <a href="https://the-bureaucracy.vercel.app">Live site</a> ·
   <a href="docs/">Documentation</a> ·
   <a href="CONTRIBUTING.md">Contributing</a> ·
   <a href="https://github.com/0xMudit/the-bureaucracy/issues">Issues</a>
